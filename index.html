@@ -1,308 +1,394 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>M Mirza Fahmi · Lead Data Engineer</title>
-  <meta name="description" content="Lead Data Engineer in Jakarta. Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster. Author of Quickhouse and graphmill.">
-  <meta name="author" content="M Mirza Fahmi">
-  <link rel="canonical" href="https://mmirzafahmi.github.io/">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111411" media="(prefers-color-scheme: dark)">
-
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="M Mirza Fahmi · Lead Data Engineer">
-  <meta property="og:description" content="Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster.">
-  <meta property="og:url" content="https://mmirzafahmi.github.io/">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "M Mirza Fahmi",
-    "jobTitle": "Lead Data Engineer",
-    "worksFor": { "@type": "Organization", "name": "Fore Coffee" },
-    "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
-    "email": "mailto:mmirzafahmi@live.com",
-    "url": "https://mmirzafahmi.github.io/",
-    "sameAs": [
-      "https://www.linkedin.com/in/mmirzafahmi",
-      "https://github.com/mmirzafahmi",
-      "https://gitlab.com/mmirzafahmi"
-    ]
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M Mirza Fahmi · Lead Data Engineer</title>
+<meta name="description" content="Lead Data Engineer in Jakarta. Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster. Author of Quickhouse and graphmill.">
+<meta name="author" content="M Mirza Fahmi">
+<link rel="canonical" href="https://mmirzafahmi.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181C19" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="M Mirza Fahmi · Lead Data Engineer">
+<meta property="og:description" content="Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster.">
+<meta property="og:url" content="https://mmirzafahmi.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var d = document.documentElement, t = null;
+  d.className += ' js';
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') {
+    t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
-  </script>
+  d.setAttribute('data-theme', t);
+  var c = t === 'dark' ? '#181C19' : '#FFFFFF';
+  var ms = document.querySelectorAll('meta[name="theme-color"]');
+  for (var i = 0; i < ms.length; i++) ms[i].setAttribute('content', c);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "M Mirza Fahmi",
+  "jobTitle": "Lead Data Engineer",
+  "worksFor": { "@type": "Organization", "name": "Fore Coffee" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
+  "email": "mailto:mmirzafahmi@live.com",
+  "url": "https://mmirzafahmi.github.io/",
+  "sameAs": [
+    "https://www.linkedin.com/in/mmirzafahmi",
+    "https://github.com/mmirzafahmi",
+    "https://gitlab.com/mmirzafahmi"
+  ]
+}
+</script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <p class="name"><a href="#top">M Mirza Fahmi</a></p>
-      <nav aria-label="Sections">
-        <ul>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top">
+      <span class="badge" aria-hidden="true">MF</span>
+      <span class="brand-txt"><span class="brand-name">M Mirza Fahmi</span><span class="brand-role">Lead Data Engineer</span></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="#overview">Overview</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm header-email" href="mailto:mmirzafahmi@live.com">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        Email me
+      </a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main id="main">
-    <section class="intro wrap" id="top" aria-labelledby="intro-title">
-      <p class="eyebrow">Lead Data Engineer · Jakarta, Indonesia</p>
-      <h1 id="intro-title">I build data warehouses and the pipelines that feed them, and I make sure the numbers in them hold up.</h1>
-      <div class="intro-body">
-        <p>I have spent 8+ years in data, more than five of them owning warehouses and ETL pipelines end to end for consumer businesses in retail, e-commerce, travel, healthcare and payments. I design dimensional models and data marts that become the trusted source for business data, and I tune queries on BigQuery and ClickHouse so dashboards stay fast and bills stay small. At Fore Coffee that work cut BI costs by more than 55%.</p>
-        <p>My pipelines pull from production databases and third-party APIs, with tests, freshness checks and alerts when data arrives late or incomplete, and they treat customer data under strict governance and access control. I started out as a data scientist, and I now also build LLM and agentic pipelines on top of governed, documented data.</p>
+<main id="main">
+
+<section id="overview" class="hero" aria-labelledby="overview-h">
+  <div class="wrap">
+    <div class="hero-head">
+      <div class="hero-copy">
+        <p class="label meta-line">Overview <span class="dot-sep" aria-hidden="true"></span> Jakarta · UTC+7</p>
+        <h1 id="overview-h">Warehouses that cost less and query faster.</h1>
+        <p class="lede">I'm Mirza, Lead Data Engineer at Fore Coffee. 8+ years in data across retail, e-commerce, travel, healthcare and payments, building on BigQuery, ClickHouse, dbt and Dagster.</p>
       </div>
-      <ul class="contact-links" aria-label="Profiles">
-        <li><a href="mailto:mmirzafahmi@live.com">mmirzafahmi@live.com</a></li>
-        <li><a href="https://www.linkedin.com/in/mmirzafahmi">LinkedIn</a></li>
-        <li><a href="https://github.com/mmirzafahmi">GitHub</a></li>
-        <li><a href="https://gitlab.com/mmirzafahmi">GitLab</a></li>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="mailto:mmirzafahmi@live.com"><span class="cta-long">Start a conversation</span><span class="cta-short">Email me</span></a>
+        <a class="btn" href="#work">View work</a>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <article class="card kpi-feature" aria-labelledby="kpi-cost">
+        <div class="row-between">
+          <h2 class="label" id="kpi-cost">BI reporting cost</h2>
+          <span class="pill">Fore Coffee · 2026</span>
+        </div>
+        <p class="big"><span class="big-num">−55%</span><span class="big-sub">or more, after the warehouse rebuild</span></p>
+        <div class="compare">
+          <div class="cmp-row"><span class="cmp-key">Before</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill" style="width: 100%"></span></span><span class="cmp-val">100</span></div>
+          <div class="cmp-row"><span class="cmp-key">After</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill is-after" style="width: 45%"></span></span><span class="cmp-val">≤45</span></div>
+          <p class="note">Indexed BI reporting cost, before = 100</p>
+        </div>
+        <p class="kpi-foot">Bronze/Silver/Gold warehouse I designed · ClickHouse + dbt self-service · ETL moved to Dagster</p>
+      </article>
+
+      <div class="kpi-grid">
+        <article class="card kpi">
+          <h2 class="label">Quickhouse throughput</h2>
+          <p class="kpi-val"><b>10M</b><span>rows/min</span></p>
+          <p class="kpi-ctx">GCP → AWS, in production at Fore Coffee</p>
+        </article>
+        <article class="card kpi">
+          <h2 class="label">Daily batch volume</h2>
+          <p class="kpi-val"><b>2 TB</b><span>/day</span></p>
+          <p class="kpi-ctx">AirAsia, on Databricks and Airflow</p>
+        </article>
+        <article class="card kpi">
+          <h2 class="label">Analysts self-serving</h2>
+          <p class="kpi-val"><b>~10</b><span>analysts</span></p>
+          <p class="kpi-ctx">On a Looker semantic layer at Good Doctor</p>
+        </article>
+        <article class="card kpi">
+          <h2 class="label">Streaming run cost</h2>
+          <p class="kpi-val"><b>&lt;$15</b><span>/month</span></p>
+          <p class="kpi-ctx">WikiStream at ~30 events/s on GCP</p>
+        </article>
+      </div>
+    </div>
+
+    <article class="card flow-card" aria-labelledby="flow-h">
+      <div class="row-between">
+        <h2 class="label" id="flow-h">How the −55% happened</h2>
+        <span class="pill">Fore Coffee warehouse · medallion layout</span>
+      </div>
+      <ol class="flow">
+        <li><span class="flow-k">00 · Sources</span><strong>Production DBs and APIs</strong><span class="flow-d">Ingested on Dagster schedules</span></li>
+        <li><span class="flow-k">01 · Bronze</span><strong>Raw, as landed</strong><span class="flow-d">Source tables kept as-is</span></li>
+        <li><span class="flow-k">02 · Silver</span><strong>Cleaned and conformed</strong><span class="flow-d">Typed, deduplicated, reconciled</span></li>
+        <li><span class="flow-k">03 · Gold</span><strong>Dimensional marts</strong><span class="flow-d">Kimball facts and dimensions in dbt</span></li>
+        <li class="is-key"><span class="flow-k"><span>04 · Serve</span><span>−55%+</span></span><strong>Self-service analytics</strong><span class="flow-d">ClickHouse + dbt platform</span></li>
+      </ol>
+      <p class="flow-foot">Across every layer: data tests · freshness checks · alerting · role-based access</p>
+    </article>
+  </div>
+</section>
+
+<section id="timeline" class="sec" aria-labelledby="timeline-h">
+  <div class="wrap sec-in">
+    <div class="head-row">
+      <div class="sec-title">
+        <p class="eyebrow">Career timeline</p>
+        <h2 class="h2" id="timeline-h">From fraud models to production warehouses</h2>
+      </div>
+      <ul class="legend" aria-label="Legend">
+        <li><span class="sw is-now" aria-hidden="true"></span>Current</li>
+        <li><span class="sw" aria-hidden="true"></span>Full-time</li>
+        <li><span class="sw is-free" aria-hidden="true"></span>Freelance</li>
       </ul>
-    </section>
-
-    <section class="section wrap" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work</h2>
-      <div class="section-body">
-        <article class="project">
-          <h3><a href="https://github.com/mmirzafahmi/quickhouse">Quickhouse</a></h3>
-          <p class="meta">Rust · Python · Apache Arrow</p>
-          <p>Moves tables from PostgreSQL, MySQL, BigQuery or ClickHouse into ClickHouse, BigQuery or CSV with a single Python call. A native Rust engine decodes each database's wire protocol straight into Arrow, reads ranges in parallel and keeps memory bounded. Full refreshes swap in atomically and incremental syncs are safe to re-run. It runs production loads at Fore Coffee, sustaining 10M rows a minute from GCP to AWS.</p>
-          <ul class="links">
-            <li><a href="https://github.com/mmirzafahmi/quickhouse">Source</a></li>
-            <li><a href="https://quickhouse.readthedocs.io">Docs</a></li>
-            <li><a href="https://pypi.org/project/quickhouse/">PyPI</a></li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <h3><a href="https://github.com/mmirzafahmi/graphmill">graphmill</a></h3>
-          <p class="meta">Python · Neo4j · ClickHouse</p>
-          <p>dbt-style modelling for property graphs. SQL models turn warehouse rows into Neo4j nodes and relationships, Cypher models derive new relationships inside the graph, and export models write the results back to ClickHouse. Dependencies are inferred from labels and relationship types, so models need no <code>ref()</code>, and the CLI follows dbt: <code>ls</code>, <code>plan</code>, <code>run</code>, <code>test</code>.</p>
-          <ul class="links">
-            <li><a href="https://github.com/mmirzafahmi/graphmill">Source</a></li>
-            <li><a href="https://pypi.org/project/graphmill/">PyPI</a></li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <h3><a href="https://github.com/mmirzafahmi/wikistream-platform">WikiStream Platform</a></h3>
-          <p class="meta">Terraform · Python · dbt · BigQuery · Grafana</p>
-          <p>An always-on pipeline for the Wikimedia EventStreams firehose, about 30 events a second. A Python consumer checkpoints its stream offset to Firestore and publishes to Pub/Sub, a BigQuery subscription lands the raw events, dbt builds hourly marts, and Grafana and Cloud Monitoring alert when data goes stale. Every layer is provisioned with Terraform from an empty GCP project for under $15 a month, and the design decisions are written up as ADRs.</p>
-          <ul class="links">
-            <li><a href="https://github.com/mmirzafahmi/wikistream-platform">Source</a></li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <h3><a href="https://github.com/mmirzafahmi/llm_agent_for_medical_chat">LLM agent for medical chat</a></h3>
-          <p class="meta">Python · FastAPI · MedGemma · GKE</p>
-          <p>An Indonesian-language medical consultation assistant. FastAPI and WebSockets sit in front of MedGemma 4B, served with vLLM on a GKE node with an NVIDIA L4 GPU. The agent follows the OPQRST assessment framework, raises red-flag warnings and turns the conversation into a structured consultation summary.</p>
-          <ul class="links">
-            <li><a href="https://github.com/mmirzafahmi/llm_agent_for_medical_chat">Source</a></li>
-          </ul>
-        </article>
-
-        <h3 class="subhead">Also on GitHub</h3>
-        <ul class="minor-projects">
-          <li>
-            <a href="https://github.com/mmirzafahmi/marginalia">Marginalia</a>
-            <span>Upload a PDF, ask questions answered from its text, and annotate it. React, FastAPI, ChromaDB and a local model through Ollama.</span>
-          </li>
-          <li>
-            <a href="https://github.com/mmirzafahmi/us-elections-pipeline">US elections pipeline</a>
-            <span>Scrapes Virginia's bulk campaign finance data and loads it into ClickHouse, orchestrated with Dagster.</span>
-          </li>
-          <li>
-            <a href="https://github.com/mmirzafahmi/llm-prompt-examiner-for-med-chat">Prompt examiner for medical chat</a>
-            <span>A test bench for consultation-summary prompts on Gemini 2.5 Flash through Vertex AI.</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <div class="section-body">
-        <article class="job">
-          <div class="job-head">
-            <h3>Lead Data Engineer <span class="org">Fore Coffee</span></h3>
-            <p class="meta"><time datetime="2026-02">Feb 2026</time> – Present · Jakarta</p>
-          </div>
-          <ul>
-            <li>Own the warehouse architecture: designed a Bronze/Silver/Gold warehouse with Kimball dimensional models in dbt as the trusted source for core business data, and set the governance policies that protect customer data.</li>
-            <li>Cut BI reporting costs by more than 55% by finding slow, expensive BigQuery queries, rewriting the transformations behind them and weighing cost against performance across Looker Studio and Metabase.</li>
-            <li>Built a self-service analytics platform on ClickHouse and dbt, with documented data marts that keep dashboards fast and let analysts answer their own questions.</li>
-            <li>Built a data observability service on Cloud Run that checks freshness and alerts teams on Slack and Lark when data is late or anomalous.</li>
-            <li>Shipped an LLM pipeline that turns social media data into sentiment reports, built on LangChain, ChromaDB and Dagster.</li>
-            <li>Moved ETL from self-hosted Airflow to a single asset-based Dagster platform. I lead a team of one data engineer and one intern.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Data Engineering Consultant <span class="org">Freelance, Upwork</span></h3>
-            <p class="meta"><time datetime="2025-02">Feb 2025</time> – <time datetime="2026-06">Jun 2026</time> · Remote</p>
-          </div>
-          <ul>
-            <li>Found why a digital agency's Meta Ads and Google Analytics numbers disagreed: Los Angeles versus Amsterdam day boundaries. Shipped a corrected BigQuery table with proper DST handling, backfilled 12 months and delivered a before-and-after validation report.</li>
-            <li>Designed staging, dimension, fact and mart layers on BigQuery for a US SaaS company, with documentation and data quality checks.</li>
-            <li>Built a medallion data platform for a German algorithmic trading firm, with dbt transformations, Kafka for streaming ingestion and Databricks for batch processing.</li>
-            <li>Delivered Grafana dashboards for data quality and pipeline health, working asynchronously with teams in the US and EU.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Lead Data Engineer <span class="org">Good Doctor Technology</span></h3>
-            <p class="meta"><time datetime="2023-08">Aug 2023</time> – <time datetime="2026-02">Feb 2026</time> · Jakarta</p>
-          </div>
-          <ul>
-            <li>Built the core analytics models and ELT pipelines behind executive reporting, with governed metric definitions in a Looker semantic layer that let about ten analysts work on their own.</li>
-            <li>Led the migration of the enterprise warehouse from on-premises servers to BigQuery, including partitioning and clustering, stored procedures and Terraform-managed infrastructure built from scratch.</li>
-            <li>Enforced governance, privacy compliance and role-based access on every warehouse object holding patient and customer data.</li>
-            <li>Owned the warehouse pipelines on Cloud Composer, with monitoring that caught data anomalies and SLA breaches before they reached downstream users.</li>
-            <li>Set the team's CI/CD, testing and code review standards, and built an AI agent that summarises medical chats with Gemini and MedGemma.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Data Software Engineer <span class="org">AirAsia</span></h3>
-            <p class="meta"><time datetime="2022-12">Dec 2022</time> – <time datetime="2023-04">Apr 2023</time> · Remote</p>
-          </div>
-          <ul>
-            <li>Built a distributed batch ETL pipeline on Databricks and Airflow that ingested 2 TB of transaction data a day from production databases and third-party APIs.</li>
-            <li>Ran stream processing on Google Cloud Dataflow, and deployed recommendation and ML pipelines on Vertex AI with the data science team.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Data Engineer <span class="org">Youtap Indonesia</span></h3>
-            <p class="meta"><time datetime="2021-08">Aug 2021</time> – <time datetime="2022-12">Dec 2022</time> · Jakarta</p>
-          </div>
-          <ul>
-            <li>Established the company data warehouse, provisioning Cloud Composer and building the ETL pipelines on it.</li>
-            <li>Owned data products from requirements to production, and built CI/CD for ELT deployments with automated integrity checks and observability dashboards.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Senior Analytics Engineer <span class="org">Huawei Technologies</span></h3>
-            <p class="meta"><time datetime="2020-07">Jul 2020</time> – <time datetime="2021-06">Jun 2021</time> · Remote</p>
-          </div>
-          <ul>
-            <li>Turned client business questions into data models and pipelines, and built the client's warehouse on self-hosted Airflow with recurring business reports.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Senior Data Scientist <span class="org">Pomona Technology</span></h3>
-            <p class="meta"><time datetime="2019-04">Apr 2019</time> – <time datetime="2020-06">Jun 2020</time> · Jakarta</p>
-          </div>
-          <ul>
-            <li>Refined RNN models that extract structured fields from OCR output, and managed a team of junior data scientists.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <h3>Data Scientist <span class="org">Bhinneka.Com</span></h3>
-            <p class="meta"><time datetime="2018-04">Apr 2018</time> – <time datetime="2019-04">Apr 2019</time> · Jakarta</p>
-          </div>
-          <ul>
-            <li>Found fraud patterns in e-commerce transactions and tailored detection to individual product lines.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <div class="section-body">
-        <dl class="skills">
-          <div>
-            <dt>Warehousing and modelling</dt>
-            <dd>BigQuery, ClickHouse, dbt, Kimball dimensional modelling, medallion architecture, data marts, metric definitions and semantic layers</dd>
-          </div>
-          <div>
-            <dt>Pipelines</dt>
-            <dd>SQL, Python, Dagster, Airflow and Cloud Composer, Databricks, Kafka, Dataflow, Pub/Sub, ingestion from production databases and third-party APIs</dd>
-          </div>
-          <div>
-            <dt>Reliability and governance</dt>
-            <dd>Data quality testing, freshness monitoring and alerting, cross-source reconciliation, query performance tuning, privacy and role-based access control</dd>
-          </div>
-          <div>
-            <dt>Infrastructure</dt>
-            <dd>GCP, AWS, Terraform, Docker, GitHub Actions and CI/CD</dd>
-          </div>
-          <div>
-            <dt>BI</dt>
-            <dd>Looker, Looker Studio, Metabase, Grafana</dd>
-          </div>
-          <div>
-            <dt>AI</dt>
-            <dd>LLM and agentic pipelines, LangChain, ChromaDB, Gemini, MedGemma, Claude Code</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section wrap" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="section-body">
-        <ul class="education">
-          <li>
-            <p><strong>Master of Engineering, Informatics Engineering</strong></p>
-            <p class="meta">Universitat de Lleida, Spain · <time datetime="2017-09">2017</time></p>
-          </li>
-          <li>
-            <p><strong>Master of Science, Computational Science</strong></p>
-            <p class="meta">Institut Teknologi Bandung, Indonesia · <time datetime="2017-10">2017</time></p>
-          </li>
-          <li>
-            <p><strong>Bachelor of Science, Physics</strong></p>
-            <p class="meta">Universitas Gadjah Mada, Indonesia · <time datetime="2013-05">2013</time></p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div class="section-body">
-        <p class="contact-lead">Email is the fastest way to reach me. I work from Jakarta (UTC+7) and have worked asynchronously with teams in Europe and the US.</p>
-        <p class="contact-email"><a href="mailto:mmirzafahmi@live.com">mmirzafahmi@live.com</a></p>
-        <ul class="contact-links">
-          <li><a href="https://www.linkedin.com/in/mmirzafahmi">LinkedIn</a></li>
-          <li><a href="https://github.com/mmirzafahmi">GitHub</a></li>
-          <li><a href="https://gitlab.com/mmirzafahmi">GitLab</a></li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>© 2026 M Mirza Fahmi</p>
     </div>
-  </footer>
+    <div class="card tl">
+      <div class="tl-row tl-axis" aria-hidden="true">
+        <span class="tl-spacer"></span><span class="tl-spacer"></span>
+        <div class="tl-years"><span style="left: 0%">2018</span><span style="left: 11.111%">2019</span><span style="left: 22.222%">2020</span><span style="left: 33.333%">2021</span><span style="left: 44.444%">2022</span><span style="left: 55.556%">2023</span><span style="left: 66.667%">2024</span><span style="left: 77.778%">2025</span><span style="left: 88.889%">2026</span></div>
+      </div>
+      <div class="tl-row"><p class="tl-co"><b>Fore Coffee</b><span>Lead Data Engineer</span></p><p class="tl-dates">Feb 2026 – now</p><div class="tl-track" aria-hidden="true"><span class="tl-bar is-now" style="--l: 89.81%; --w: 9.26%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Freelance, via Upwork</b><span>Data Engineering Consultant</span></p><p class="tl-dates">Feb 2025 – Jun 2026</p><div class="tl-track" aria-hidden="true"><span class="tl-bar is-free" style="--l: 78.70%; --w: 15.74%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Good Doctor Technology</b><span>Lead Data Engineer</span></p><p class="tl-dates">Aug 2023 – Feb 2026</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 62.04%; --w: 28.70%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>AirAsia</b><span>Data Software Engineer</span></p><p class="tl-dates">Dec 2022 – Apr 2023</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 54.63%; --w: 4.63%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Youtap Indonesia</b><span>Data Engineer</span></p><p class="tl-dates">Aug 2021 – Dec 2022</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 39.81%; --w: 15.74%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Huawei Technologies</b><span>Senior Analytics Engineer</span></p><p class="tl-dates">Jul 2020 – Jun 2021</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 27.78%; --w: 11.11%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Pomona Technology</b><span>Senior Data Scientist</span></p><p class="tl-dates">Apr 2019 – Jun 2020</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 13.89%; --w: 13.89%"></span></div></div>
+      <div class="tl-row"><p class="tl-co"><b>Bhinneka.Com</b><span>Data Scientist</span></p><p class="tl-dates">Apr 2018 – Apr 2019</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 2.78%; --w: 12.04%"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="sec" aria-labelledby="experience-h">
+  <div class="wrap sec-in">
+    <div class="head-row">
+      <div class="sec-title">
+        <p class="eyebrow">Experience</p>
+        <h2 class="h2" id="experience-h">What each role shipped</h2>
+      </div>
+    </div>
+    <div class="ex-grid">
+      <article class="card ex">
+        <div class="ex-head"><div><h3>Fore Coffee</h3><p class="ex-role">Lead Data Engineer · Jakarta</p></div><span class="pill pill-accent">Current</span></div>
+        <ul class="bullets">
+          <li>Designed the Bronze/Silver/Gold warehouse and cut BI reporting costs by more than 55%.</li>
+          <li>Built a ClickHouse + dbt self-service platform and a Cloud Run data observability service.</li>
+          <li>Moved ETL to Dagster; shipped an LLM sentiment pipeline. Leads one engineer and one intern.</li>
+        </ul>
+        <p class="ex-foot">Feb 2026 – now</p>
+      </article>
+      <article class="card ex">
+        <div class="ex-head"><div><h3>Freelance, via Upwork</h3><p class="ex-role">Data Engineering Consultant · Remote</p></div><span class="pill">Contract</span></div>
+        <ul class="bullets">
+          <li>Fixed a timezone-related reporting mismatch and ran a 12-month backfill.</li>
+          <li>Designed BigQuery layers for a US SaaS company.</li>
+          <li>Built a dbt, Kafka and Databricks medallion platform for a German trading firm; delivered Grafana dashboards.</li>
+        </ul>
+        <p class="ex-foot">Feb 2025 – Jun 2026</p>
+      </article>
+      <article class="card ex">
+        <div class="ex-head"><div><h3>Good Doctor Technology</h3><p class="ex-role">Lead Data Engineer · Jakarta</p></div></div>
+        <ul class="bullets">
+          <li>Built executive reporting models behind a Looker semantic layer used by about ten analysts.</li>
+          <li>Led the move to BigQuery with Terraform; enforced privacy and access controls.</li>
+          <li>Ran Cloud Composer pipelines; built a medical-chat summarisation agent.</li>
+        </ul>
+        <p class="ex-foot">Aug 2023 – Feb 2026</p>
+      </article>
+    </div>
+
+    <div class="card earlier">
+      <table>
+        <caption class="label">Earlier roles</caption>
+        <thead><tr><th scope="col">Dates</th><th scope="col">Company · Role</th><th scope="col">What I did</th></tr></thead>
+        <tbody>
+          <tr><td class="when">Dec 2022 – Apr 2023</td><td class="who"><strong>AirAsia</strong><span>Data Software Engineer · Remote</span></td><td>Batch ETL on Databricks and Airflow handling about 2 TB a day, plus Dataflow streaming and Vertex AI ML pipelines.</td></tr>
+          <tr><td class="when">Aug 2021 – Dec 2022</td><td class="who"><strong>Youtap Indonesia</strong><span>Data Engineer · Jakarta</span></td><td>Set up the company data warehouse on Cloud Composer and built CI/CD for ELT.</td></tr>
+          <tr><td class="when">Jul 2020 – Jun 2021</td><td class="who"><strong>Huawei Technologies</strong><span>Senior Analytics Engineer · Remote</span></td><td>Built a client warehouse on self-hosted Airflow, with recurring reports.</td></tr>
+          <tr><td class="when">Apr 2019 – Jun 2020</td><td class="who"><strong>Pomona Technology</strong><span>Senior Data Scientist · Jakarta</span></td><td>Refined RNN models for OCR field extraction and managed junior data scientists.</td></tr>
+          <tr><td class="when">Apr 2018 – Apr 2019</td><td class="who"><strong>Bhinneka.Com</strong><span>Data Scientist · Jakarta</span></td><td>Developed fraud detection for e-commerce transactions.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="sec" aria-labelledby="work-h">
+  <div class="wrap sec-in">
+    <div class="head-row">
+      <div class="sec-title">
+        <p class="eyebrow">Open source &amp; builds</p>
+        <h2 class="h2" id="work-h">Tools I maintain and platforms I built</h2>
+      </div>
+      <a class="arrow-link" href="https://github.com/mmirzafahmi">All repositories on GitHub
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="proj-grid">
+      <article class="card proj">
+        <div class="row-between"><span class="repo">mmirzafahmi/quickhouse</span><span class="pill pill-accent">In production</span></div>
+        <h3>Quickhouse</h3>
+        <p class="proj-desc">Moves tables from PostgreSQL, MySQL, BigQuery or ClickHouse into ClickHouse, BigQuery or CSV.</p>
+        <p class="stat"><b>10M rows/min</b><span>GCP → AWS at Fore Coffee</span></p>
+        <ul class="tags" aria-label="Stack"><li>Rust</li><li>Python</li><li>Apache Arrow</li></ul>
+        <p class="links"><a href="https://github.com/mmirzafahmi/quickhouse">Source</a><a href="https://quickhouse.readthedocs.io">Docs</a><a href="https://pypi.org/project/quickhouse/">PyPI</a></p>
+      </article>
+      <article class="card proj">
+        <div class="row-between"><span class="repo">mmirzafahmi/graphmill</span><span class="pill">On PyPI</span></div>
+        <h3>graphmill</h3>
+        <p class="proj-desc">dbt-style modelling for property graphs: SQL, Cypher and export models in one project.</p>
+        <p class="stat"><b>3 model types</b><span>SQL · Cypher · export</span></p>
+        <ul class="tags" aria-label="Stack"><li>Python</li><li>Neo4j</li><li>ClickHouse</li></ul>
+        <p class="links"><a href="https://github.com/mmirzafahmi/graphmill">Source</a><a href="https://pypi.org/project/graphmill/">PyPI</a></p>
+      </article>
+      <article class="card proj">
+        <div class="row-between"><span class="repo">mmirzafahmi/wikistream-platform</span><span class="pill">Reference build</span></div>
+        <h3>WikiStream Platform</h3>
+        <p class="proj-desc">A streaming pipeline for Wikimedia events, from ingestion to Grafana, provisioned with Terraform.</p>
+        <p class="stat"><b>&lt;$15/month</b><span>at ~30 events a second</span></p>
+        <ul class="tags" aria-label="Stack"><li>Terraform</li><li>Python</li><li>dbt</li><li>BigQuery</li><li>Grafana</li></ul>
+        <p class="links"><a href="https://github.com/mmirzafahmi/wikistream-platform">Source</a></p>
+      </article>
+      <article class="card proj">
+        <div class="row-between"><span class="repo">mmirzafahmi/llm_agent_for_medical_chat</span><span class="pill">LLM system</span></div>
+        <h3>LLM agent for medical chat</h3>
+        <p class="proj-desc">An Indonesian-language consultation assistant with red-flag warnings and structured summaries.</p>
+        <p class="stat"><b>MedGemma 4B</b><span>on a GKE node with an NVIDIA L4</span></p>
+        <ul class="tags" aria-label="Stack"><li>Python</li><li>FastAPI</li><li>MedGemma</li><li>GKE</li></ul>
+        <p class="links"><a href="https://github.com/mmirzafahmi/llm_agent_for_medical_chat">Source</a></p>
+      </article>
+    </div>
+    <div class="card also">
+      <h3 class="label">Also on GitHub</h3>
+      <ul>
+        <li><a href="https://github.com/mmirzafahmi/marginalia"><b>Marginalia</b><span>PDF question-answering and annotation</span></a></li>
+        <li><a href="https://github.com/mmirzafahmi/us-elections-pipeline"><b>US elections pipeline</b><span>Campaign-finance data on ClickHouse and Dagster</span></a></li>
+        <li><a href="https://github.com/mmirzafahmi/llm-prompt-examiner-for-med-chat"><b>Prompt examiner</b><span>Test bench for medical-chat summary prompts, Gemini on Vertex AI</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec" aria-labelledby="skills-h">
+  <div class="wrap sec-in">
+    <div class="split">
+      <div class="split-side">
+        <p class="eyebrow">Skills</p>
+        <h2 class="h2" id="skills-h">Stack</h2>
+        <p class="split-desc">Grouped by the job each tool does in a warehouse.</p>
+      </div>
+      <div class="split-main card skills">
+        <div class="skill-row"><h3>Warehousing &amp; modelling</h3><ul class="chips"><li>BigQuery</li><li>ClickHouse</li><li>dbt</li><li>Kimball modelling</li><li>Medallion</li><li>Data marts</li><li>Metric definitions</li><li>Semantic layers</li></ul></div>
+        <div class="skill-row"><h3>Pipelines</h3><ul class="chips"><li>SQL</li><li>Python</li><li>Dagster</li><li>Airflow / Cloud Composer</li><li>Databricks</li><li>Kafka</li><li>Dataflow</li><li>Pub/Sub</li><li>DB and API ingestion</li></ul></div>
+        <div class="skill-row"><h3>Reliability &amp; governance</h3><ul class="chips"><li>Data quality tests</li><li>Freshness monitoring</li><li>Alerting</li><li>Cross-source reconciliation</li><li>Query tuning</li><li>Privacy and RBAC</li></ul></div>
+        <div class="skill-row"><h3>Infrastructure</h3><ul class="chips"><li>GCP</li><li>AWS</li><li>Terraform</li><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li></ul></div>
+        <div class="skill-row"><h3>BI</h3><ul class="chips"><li>Looker</li><li>Looker Studio</li><li>Metabase</li><li>Grafana</li></ul></div>
+        <div class="skill-row"><h3>AI</h3><ul class="chips"><li>LLM and agentic pipelines</li><li>LangChain</li><li>ChromaDB</li><li>Gemini</li><li>MedGemma</li><li>Claude Code</li></ul></div>
+      </div>
+    </div>
+
+    <div class="split edu" id="education">
+      <div class="split-side">
+        <p class="eyebrow">Education</p>
+        <h2 class="h2">Physics, then computation</h2>
+      </div>
+      <div class="split-main edu-grid">
+        <div class="card edu-card"><span class="edu-y">2017</span><b>M.Eng. Informatics Engineering</b><span class="edu-where">Universitat de Lleida</span></div>
+        <div class="card edu-card"><span class="edu-y">2017</span><b>M.Sc. Computational Science</b><span class="edu-where">Institut Teknologi Bandung</span></div>
+        <div class="card edu-card"><span class="edu-y">2013</span><b>B.Sc. Physics</b><span class="edu-where">Universitas Gadjah Mada</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="contact-h">
+  <div class="contact-card">
+    <div class="contact-copy">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-h">Email is the fastest way to reach me.</h2>
+      <p>Based in Jakarta (UTC+7). I work with teams in Europe and the US.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="email" href="mailto:mmirzafahmi@live.com">mmirzafahmi@live.com</a>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mmirzafahmi">LinkedIn</a>
+        <a href="https://github.com/mmirzafahmi">GitHub</a>
+        <a href="https://gitlab.com/mmirzafahmi">GitLab</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in"><span>© 2026 M Mirza Fahmi</span><span>Lead Data Engineer · Jakarta</span></div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('theme-toggle');
+  var metas = document.querySelectorAll('meta[name="theme-color"]');
+  var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+
+  function stored() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  function apply(t) {
+    root.setAttribute('data-theme', t);
+    var label = t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    themeBtn.setAttribute('aria-label', label);
+    themeBtn.setAttribute('title', label);
+    for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', t === 'dark' ? '#181C19' : '#FFFFFF');
+  }
+  apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+  if (mq) {
+    var follow = function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); };
+    if (mq.addEventListener) mq.addEventListener('change', follow); else if (mq.addListener) mq.addListener(follow);
+  }
+
+  var menuBtn = document.getElementById('menu-toggle');
+  var nav = document.getElementById('site-nav');
+  function setMenu(open) {
+    nav.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('is-open')); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); menuBtn.focus(); }
+  });
+})();
+</script>
 </body>
 </html>
