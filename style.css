@@ -15,6 +15,7 @@
   --bar: #737B73;
   --dot: #9AA19A;
   --accent: #2F5BEA;
+  --ok: #1A8F4C;
   --on-accent: #FFFFFF;
   --on-accent-line: rgba(255, 255, 255, 0.7);
   --inv-bg: #FFFFFF;
@@ -42,6 +43,7 @@
   --bar: #7E877F;
   --dot: #5F685F;
   --accent: #8DA5F3;
+  --ok: #4CC38A;
   --on-accent: #111411;
   --on-accent-line: rgba(17, 20, 17, 0.55);
   --inv-bg: #111411;
@@ -67,6 +69,7 @@
     --bar: #7E877F;
     --dot: #5F685F;
     --accent: #8DA5F3;
+    --ok: #4CC38A;
     --on-accent: #111411;
     --on-accent-line: rgba(17, 20, 17, 0.55);
     --inv-bg: #111411;
@@ -243,6 +246,20 @@ a:hover { color: var(--text); }
 .hero-copy { flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .meta-line { display: inline-flex; align-items: center; gap: 10px; }
 .dot-sep { width: 4px; height: 4px; border-radius: 50%; background: var(--dot); }
+.status {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+.status-dot { width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: var(--ok); }
 h1 {
   font-weight: 600;
   font-size: clamp(34px, 4.2vw, 58px);

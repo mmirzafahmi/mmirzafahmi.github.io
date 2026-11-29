@@ -92,6 +92,7 @@
     <div class="hero-head">
       <div class="hero-copy">
         <p class="label meta-line">Overview <span class="dot-sep" aria-hidden="true"></span> Jakarta · UTC+7</p>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to work · willing to relocate</p>
         <h1 id="overview-h">Warehouses that cost less and query faster.</h1>
         <p class="lede">I'm Mirza, Lead Data Engineer at Fore Coffee. 8+ years in data across retail, e-commerce, travel, healthcare and payments, building on BigQuery, ClickHouse, dbt and Dagster.</p>
       </div>
@@ -107,13 +108,13 @@
           <h2 class="label" id="kpi-cost">BI reporting cost</h2>
           <span class="pill">Fore Coffee · 2026</span>
         </div>
-        <p class="big"><span class="big-num">−55%</span><span class="big-sub">or more, after the warehouse rebuild</span></p>
+        <p class="big"><span class="big-num">−55%</span><span class="big-sub">or more, by fixing the queries behind the dashboards</span></p>
         <div class="compare">
           <div class="cmp-row"><span class="cmp-key">Before</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill" style="width: 100%"></span></span><span class="cmp-val">100</span></div>
           <div class="cmp-row"><span class="cmp-key">After</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill is-after" style="width: 45%"></span></span><span class="cmp-val">≤45</span></div>
           <p class="note">Indexed BI reporting cost, before = 100</p>
         </div>
-        <p class="kpi-foot">Bronze/Silver/Gold warehouse I designed · ClickHouse + dbt self-service · ETL moved to Dagster</p>
+        <p class="kpi-foot">Found the slowest, most expensive BigQuery queries · rewrote the transformations behind them · weighed cost against performance across Looker Studio and Metabase</p>
       </article>
 
       <div class="kpi-grid">
@@ -142,15 +143,15 @@
 
     <article class="card flow-card" aria-labelledby="flow-h">
       <div class="row-between">
-        <h2 class="label" id="flow-h">How the −55% happened</h2>
-        <span class="pill">Fore Coffee warehouse · medallion layout</span>
+        <h2 class="label" id="flow-h">The warehouse I designed</h2>
+        <span class="pill">Fore Coffee · medallion layout</span>
       </div>
       <ol class="flow">
         <li><span class="flow-k">00 · Sources</span><strong>Production DBs and APIs</strong><span class="flow-d">Ingested on Dagster schedules</span></li>
         <li><span class="flow-k">01 · Bronze</span><strong>Raw, as landed</strong><span class="flow-d">Source tables kept as-is</span></li>
         <li><span class="flow-k">02 · Silver</span><strong>Cleaned and conformed</strong><span class="flow-d">Typed, deduplicated, reconciled</span></li>
         <li><span class="flow-k">03 · Gold</span><strong>Dimensional marts</strong><span class="flow-d">Kimball facts and dimensions in dbt</span></li>
-        <li class="is-key"><span class="flow-k"><span>04 · Serve</span><span>−55%+</span></span><strong>Self-service analytics</strong><span class="flow-d">ClickHouse + dbt platform</span></li>
+        <li class="is-key"><span class="flow-k">04 · Serve</span><strong>Self-service analytics</strong><span class="flow-d">ClickHouse + dbt platform</span></li>
       </ol>
       <p class="flow-foot">Across every layer: data tests · freshness checks · alerting · role-based access</p>
     </article>
@@ -199,8 +200,8 @@
       <article class="card ex">
         <div class="ex-head"><div><h3>Fore Coffee</h3><p class="ex-role">Lead Data Engineer · Jakarta</p></div><span class="pill pill-accent">Current</span></div>
         <ul class="bullets">
-          <li>Designed the Bronze/Silver/Gold warehouse and cut BI reporting costs by more than 55%.</li>
-          <li>Built a ClickHouse + dbt self-service platform and a Cloud Run data observability service.</li>
+          <li>Cut BI reporting costs by more than 55% by finding slow, expensive BigQuery queries and rewriting the transformations behind them.</li>
+          <li>Designed the Bronze/Silver/Gold warehouse in dbt; built a ClickHouse self-service platform and a Cloud Run data observability service.</li>
           <li>Moved ETL to Dagster; shipped an LLM sentiment pipeline. Leads one engineer and one intern.</li>
         </ul>
         <p class="ex-foot">Feb 2026 – now</p>
@@ -333,7 +334,7 @@
     <div class="contact-copy">
       <p class="eyebrow">Contact</p>
       <h2 id="contact-h">Email is the fastest way to reach me.</h2>
-      <p>Based in Jakarta (UTC+7). I work with teams in Europe and the US.</p>
+      <p>Open to work and willing to relocate. Based in Jakarta (UTC+7), and I have worked asynchronously with teams in Europe and the US.</p>
     </div>
     <div class="contact-actions">
       <a class="email" href="mailto:mmirzafahmi@live.com">mmirzafahmi@live.com</a>
