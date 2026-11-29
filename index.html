@@ -4,35 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M Mirza Fahmi · Lead Data Engineer</title>
-<meta name="description" content="Lead Data Engineer in Jakarta. Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster. Author of Quickhouse and graphmill.">
+<meta name="description" content="Lead Data Engineer in Jakarta, open to work and willing to relocate. Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster. Author of Quickhouse and graphmill.">
 <meta name="author" content="M Mirza Fahmi">
 <link rel="canonical" href="https://mmirzafahmi.github.io/">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#181C19" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0E0C">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="M Mirza Fahmi · Lead Data Engineer">
-<meta property="og:description" content="Data warehouses, dimensional models and reliable pipelines on BigQuery, ClickHouse, dbt and Dagster.">
+<meta property="og:description" content="Data in. Answers out. Cost down 55%. Warehouses and pipelines on BigQuery, ClickHouse, dbt and Dagster.">
 <meta property="og:url" content="https://mmirzafahmi.github.io/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>
-(function () {
-  var d = document.documentElement, t = null;
-  d.className += ' js';
-  try { t = localStorage.getItem('theme'); } catch (e) {}
-  if (t !== 'light' && t !== 'dark') {
-    t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  d.setAttribute('data-theme', t);
-  var c = t === 'dark' ? '#181C19' : '#FFFFFF';
-  var ms = document.querySelectorAll('meta[name="theme-color"]');
-  for (var i = 0; i < ms.length; i++) ms[i].setAttribute('content', c);
-})();
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -43,6 +28,7 @@
   "worksFor": { "@type": "Organization", "name": "Fore Coffee" },
   "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
   "email": "mailto:mmirzafahmi@live.com",
+  "image": "https://mmirzafahmi.github.io/assets/mirza.jpg",
   "url": "https://mmirzafahmi.github.io/",
   "sameAs": [
     "https://www.linkedin.com/in/mmirzafahmi",
@@ -54,341 +40,456 @@
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
+<div style="min-height: 100vh; overflow: hidden; background: #0B0E0C; color: #E9F0EA; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased">
 
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="brand" href="#top">
-      <span class="badge" aria-hidden="true">MF</span>
-      <span class="brand-txt"><span class="brand-name">M Mirza Fahmi</span><span class="brand-role">Lead Data Engineer</span></span>
-    </a>
-    <nav class="nav" id="site-nav" aria-label="Primary">
-      <a href="#overview">Overview</a>
-      <a href="#timeline">Timeline</a>
-      <a href="#experience">Experience</a>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-btn theme-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-      </button>
-      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-      <a class="btn btn-primary btn-sm header-email" href="mailto:mmirzafahmi@live.com">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        Email me
-      </a>
-    </div>
-  </div>
+<header style="max-width: 1280px; margin: 0 auto; padding: 20px clamp(20px, 3vw, 40px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #C6F432; animation: c-pulse 2s ease-out infinite"></span>
+mirza fahmi
+</a>
+<nav class="c-nav" aria-label="Primary" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px">
+<a href="#flow" style="padding: 12px 0; white-space: nowrap">/pipeline</a>
+<a href="#numbers" style="padding: 12px 0; white-space: nowrap">/numbers</a>
+<a href="#experience" style="padding: 12px 0; white-space: nowrap">/experience</a>
+<a href="#work" style="padding: 12px 0; white-space: nowrap">/work</a>
+<a href="#skills" style="padding: 12px 0; white-space: nowrap">/stack</a>
+<a href="#contact" style="padding: 12px 0; white-space: nowrap">/contact</a>
+</nav>
+<a href="mailto:mmirzafahmi@live.com" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 1px solid #C6F432; border-radius: 999px; color: #C6F432; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px">Get in touch
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+</a>
 </header>
 
 <main id="main">
-
-<section id="overview" class="hero" aria-labelledby="overview-h">
-  <div class="wrap">
-    <div class="hero-head">
-      <div class="hero-copy">
-        <p class="label meta-line">Overview <span class="dot-sep" aria-hidden="true"></span> Jakarta · UTC+7</p>
-        <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to work · willing to relocate</p>
-        <h1 id="overview-h">Warehouses that cost less and query faster.</h1>
-        <p class="lede">I'm Mirza, Lead Data Engineer at Fore Coffee. 8+ years in data across retail, e-commerce, travel, healthcare and payments, building on BigQuery, ClickHouse, dbt and Dagster.</p>
-      </div>
-      <div class="hero-ctas">
-        <a class="btn btn-primary" href="mailto:mmirzafahmi@live.com"><span class="cta-long">Start a conversation</span><span class="cta-short">Email me</span></a>
-        <a class="btn" href="#work">View work</a>
-      </div>
-    </div>
-
-    <div class="kpis">
-      <article class="card kpi-feature" aria-labelledby="kpi-cost">
-        <div class="row-between">
-          <h2 class="label" id="kpi-cost">BI reporting cost</h2>
-          <span class="pill">Fore Coffee · 2026</span>
-        </div>
-        <p class="big"><span class="big-num">−55%</span><span class="big-sub">or more, by fixing the queries behind the dashboards</span></p>
-        <div class="compare">
-          <div class="cmp-row"><span class="cmp-key">Before</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill" style="width: 100%"></span></span><span class="cmp-val">100</span></div>
-          <div class="cmp-row"><span class="cmp-key">After</span><span class="cmp-track" aria-hidden="true"><span class="cmp-fill is-after" style="width: 45%"></span></span><span class="cmp-val">≤45</span></div>
-          <p class="note">Indexed BI reporting cost, before = 100</p>
-        </div>
-        <p class="kpi-foot">Found the slowest, most expensive BigQuery queries · rewrote the transformations behind them · weighed cost against performance across Looker Studio and Metabase</p>
-      </article>
-
-      <div class="kpi-grid">
-        <article class="card kpi">
-          <h2 class="label">Quickhouse throughput</h2>
-          <p class="kpi-val"><b>10M</b><span>rows/min</span></p>
-          <p class="kpi-ctx">GCP → AWS, in production at Fore Coffee</p>
-        </article>
-        <article class="card kpi">
-          <h2 class="label">Daily batch volume</h2>
-          <p class="kpi-val"><b>2 TB</b><span>/day</span></p>
-          <p class="kpi-ctx">AirAsia, on Databricks and Airflow</p>
-        </article>
-        <article class="card kpi">
-          <h2 class="label">Analysts self-serving</h2>
-          <p class="kpi-val"><b>~10</b><span>analysts</span></p>
-          <p class="kpi-ctx">On a Looker semantic layer at Good Doctor</p>
-        </article>
-        <article class="card kpi">
-          <h2 class="label">Streaming run cost</h2>
-          <p class="kpi-val"><b>&lt;$15</b><span>/month</span></p>
-          <p class="kpi-ctx">WikiStream at ~30 events/s on GCP</p>
-        </article>
-      </div>
-    </div>
-
-    <article class="card flow-card" aria-labelledby="flow-h">
-      <div class="row-between">
-        <h2 class="label" id="flow-h">The warehouse I designed</h2>
-        <span class="pill">Fore Coffee · medallion layout</span>
-      </div>
-      <ol class="flow">
-        <li><span class="flow-k">00 · Sources</span><strong>Production DBs and APIs</strong><span class="flow-d">Ingested on Dagster schedules</span></li>
-        <li><span class="flow-k">01 · Bronze</span><strong>Raw, as landed</strong><span class="flow-d">Source tables kept as-is</span></li>
-        <li><span class="flow-k">02 · Silver</span><strong>Cleaned and conformed</strong><span class="flow-d">Typed, deduplicated, reconciled</span></li>
-        <li><span class="flow-k">03 · Gold</span><strong>Dimensional marts</strong><span class="flow-d">Kimball facts and dimensions in dbt</span></li>
-        <li class="is-key"><span class="flow-k">04 · Serve</span><strong>Self-service analytics</strong><span class="flow-d">ClickHouse + dbt platform</span></li>
-      </ol>
-      <p class="flow-foot">Across every layer: data tests · freshness checks · alerting · role-based access</p>
-    </article>
-  </div>
+<section aria-labelledby="c-h1" style="max-width: 1280px; margin: 0 auto; padding: clamp(32px, 5vw, 64px) clamp(20px, 3vw, 40px) clamp(40px, 5vw, 56px)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px 48px">
+<div style="flex: 1 1 640px; min-width: 0">
+<div style="margin: 0 0 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; animation: c-rise .7s ease-out both">
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 14px; border-radius: 999px; background: #C6F432; color: #0B0E0C; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #0B0E0C; animation: c-blink 1.4s steps(1) infinite"></span>OPEN TO WORK</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 14px; border-radius: 999px; border: 1px solid #4FE3C1; color: #4FE3C1; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18"></path><path d="M12 3a14 14 0 0 0 0 18"></path></svg>WILLING TO RELOCATE</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; letter-spacing: 0.06em; color: #8FA096">LEAD DATA ENGINEER · FORE COFFEE · JAKARTA, UTC+7</span>
+</div>
+<h1 id="c-h1" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(44px, 7.6vw, 120px); line-height: 0.94; letter-spacing: -0.045em">
+<span style="display: block; animation: c-rise .8s cubic-bezier(.2,.7,.1,1) .05s both">Data in.</span>
+<span style="display: block; animation: c-rise .8s cubic-bezier(.2,.7,.1,1) .18s both">Answers out.</span>
+<span style="display: block; color: #C6F432; animation: c-rise .8s cubic-bezier(.2,.7,.1,1) .31s both">Cost down 55%.</span>
+</h1>
+</div>
+<div class="c-photo" style="flex: 0 0 auto; position: relative; width: 272px; height: 272px; animation: c-rise .9s cubic-bezier(.2,.7,.1,1) .4s both">
+<span aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 272px; height: 272px; box-sizing: border-box; border-radius: 50%; border: 2px dashed #C6F432; animation: c-spin 28s linear infinite"></span>
+<span style="position: absolute; left: 16px; top: 16px; width: 240px; height: 240px; border-radius: 50%; overflow: hidden; background: #FFFFFF; box-shadow: 0 0 0 6px #0B0E0C"><img src="assets/mirza.jpg" alt="Portrait of M Mirza Fahmi" style="display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04)"></span>
+<span aria-hidden="true" style="position: absolute; right: 38px; bottom: 38px; width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; background: #C6F432; border: 3px solid #0B0E0C; animation: c-pulse 2s ease-out infinite"></span>
+</div>
+</div>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; animation: c-rise .8s ease-out .45s both">
+<p style="margin: 0; flex: 1 1 520px; max-width: 600px; font-size: 19px; color: #A9B8AE">I'm Mirza, Lead Data Engineer at Fore Coffee. I build warehouses and pipelines on BigQuery, ClickHouse, dbt and Dagster that are tested, observable and cheap to run.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:mmirzafahmi@live.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #C6F432; color: #0B0E0C; font-weight: 600; font-size: 16px">Email me
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</a>
+<a href="#flow" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1px solid #2A352E; font-weight: 500; font-size: 16px">Watch the pipeline</a>
+</div>
+</div>
 </section>
 
-<section id="timeline" class="sec" aria-labelledby="timeline-h">
-  <div class="wrap sec-in">
-    <div class="head-row">
-      <div class="sec-title">
-        <p class="eyebrow">Career timeline</p>
-        <h2 class="h2" id="timeline-h">From fraud models to production warehouses</h2>
-      </div>
-      <ul class="legend" aria-label="Legend">
-        <li><span class="sw is-now" aria-hidden="true"></span>Current</li>
-        <li><span class="sw" aria-hidden="true"></span>Full-time</li>
-        <li><span class="sw is-free" aria-hidden="true"></span>Freelance</li>
-      </ul>
-    </div>
-    <div class="card tl">
-      <div class="tl-row tl-axis" aria-hidden="true">
-        <span class="tl-spacer"></span><span class="tl-spacer"></span>
-        <div class="tl-years"><span style="left: 0%">2018</span><span style="left: 11.111%">2019</span><span style="left: 22.222%">2020</span><span style="left: 33.333%">2021</span><span style="left: 44.444%">2022</span><span style="left: 55.556%">2023</span><span style="left: 66.667%">2024</span><span style="left: 77.778%">2025</span><span style="left: 88.889%">2026</span></div>
-      </div>
-      <div class="tl-row"><p class="tl-co"><b>Fore Coffee</b><span>Lead Data Engineer</span></p><p class="tl-dates">Feb 2026 – now</p><div class="tl-track" aria-hidden="true"><span class="tl-bar is-now" style="--l: 89.81%; --w: 9.26%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Freelance, via Upwork</b><span>Data Engineering Consultant</span></p><p class="tl-dates">Feb 2025 – Jun 2026</p><div class="tl-track" aria-hidden="true"><span class="tl-bar is-free" style="--l: 78.70%; --w: 15.74%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Good Doctor Technology</b><span>Lead Data Engineer</span></p><p class="tl-dates">Aug 2023 – Feb 2026</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 62.04%; --w: 28.70%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>AirAsia</b><span>Data Software Engineer</span></p><p class="tl-dates">Dec 2022 – Apr 2023</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 54.63%; --w: 4.63%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Youtap Indonesia</b><span>Data Engineer</span></p><p class="tl-dates">Aug 2021 – Dec 2022</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 39.81%; --w: 15.74%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Huawei Technologies</b><span>Senior Analytics Engineer</span></p><p class="tl-dates">Jul 2020 – Jun 2021</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 27.78%; --w: 11.11%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Pomona Technology</b><span>Senior Data Scientist</span></p><p class="tl-dates">Apr 2019 – Jun 2020</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 13.89%; --w: 13.89%"></span></div></div>
-      <div class="tl-row"><p class="tl-co"><b>Bhinneka.Com</b><span>Data Scientist</span></p><p class="tl-dates">Apr 2018 – Apr 2019</p><div class="tl-track" aria-hidden="true"><span class="tl-bar" style="--l: 2.78%; --w: 12.04%"></span></div></div>
-    </div>
-  </div>
+<section id="flow" aria-labelledby="c-flow-h" style="border-top: 1px solid #1E2621; border-bottom: 1px solid #1E2621; background-color: #0D110E; background-image: linear-gradient(#141A16 1px, transparent 1px), linear-gradient(90deg, #141A16 1px, transparent 1px); background-size: 40px 40px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 44px clamp(20px, 3vw, 40px) 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #8FA096">
+<h2 id="c-flow-h" style="margin: 0; font-size: 12px; font-weight: 400">FIG. 01 — FORE COFFEE WAREHOUSE</h2>
+<span style="display: inline-flex; align-items: center; gap: 8px; color: #C6F432"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #C6F432; animation: c-blink 1.2s steps(1) infinite"></span>STREAMING</span>
+</div>
+
+<div class="c-flow" style="margin-top: 28px; display: flex; align-items: center">
+<div class="c-node" style="flex: 0 0 172px; box-sizing: border-box; padding: 16px; border: 1px solid #2A352E; border-radius: 12px; background: #0F1411; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #4FE3C1">00 · SOURCES</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2">Production DBs and APIs</span>
+<span style="font-size: 13px; line-height: 1.4; color: #8FA096">Ingested on Dagster schedules</span>
+<span aria-hidden="true" style="display: flex; gap: 4px; margin-top: 2px"><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .12s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .24s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .36s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .48s infinite"></span></span>
+</div>
+<div class="c-conn" aria-hidden="true" style="flex: 1 1 0; min-width: 32px; height: 12px; position: relative; overflow: hidden; background: linear-gradient(#2A352E, #2A352E) center / 100% 2px no-repeat"><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear .6s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear 1.2s infinite"></span></div>
+<div class="c-node" style="flex: 0 0 172px; box-sizing: border-box; padding: 16px; border: 1px solid #2A352E; border-radius: 12px; background: #0F1411; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #4FE3C1">01 · BRONZE</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2">Raw, as landed</span>
+<span style="font-size: 13px; line-height: 1.4; color: #8FA096">Source tables kept as-is</span>
+<span aria-hidden="true" style="display: flex; gap: 4px; margin-top: 2px"><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .2s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .32s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .44s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .56s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .68s infinite"></span></span>
+</div>
+<div class="c-conn" aria-hidden="true" style="flex: 1 1 0; min-width: 32px; height: 12px; position: relative; overflow: hidden; background: linear-gradient(#2A352E, #2A352E) center / 100% 2px no-repeat"><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear .3s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear .9s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear 1.5s infinite"></span></div>
+<div class="c-node" style="flex: 0 0 172px; box-sizing: border-box; padding: 16px; border: 1px solid #2A352E; border-radius: 12px; background: #0F1411; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #4FE3C1">02 · SILVER</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2">Cleaned and conformed</span>
+<span style="font-size: 13px; line-height: 1.4; color: #8FA096">Typed, deduplicated, reconciled</span>
+<span aria-hidden="true" style="display: flex; gap: 4px; margin-top: 2px"><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .4s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .52s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #4FE3C1; animation: c-lit 1.6s ease-in-out .64s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .76s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .88s infinite"></span></span>
+</div>
+<div class="c-conn" aria-hidden="true" style="flex: 1 1 0; min-width: 32px; height: 12px; position: relative; overflow: hidden; background: linear-gradient(#2A352E, #2A352E) center / 100% 2px no-repeat"><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #4FE3C1; box-shadow: 0 0 10px #4FE3C1; animation: c-pkt 1.8s linear .15s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #C6F432; box-shadow: 0 0 10px #C6F432; animation: c-pkt 1.8s linear .75s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #C6F432; box-shadow: 0 0 10px #C6F432; animation: c-pkt 1.8s linear 1.35s infinite"></span></div>
+<div class="c-node" style="flex: 0 0 172px; box-sizing: border-box; padding: 16px; border: 1px solid #2A352E; border-radius: 12px; background: #0F1411; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #C6F432">03 · GOLD</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2">Dimensional marts</span>
+<span style="font-size: 13px; line-height: 1.4; color: #8FA096">Kimball facts and dimensions in dbt</span>
+<span aria-hidden="true" style="display: flex; gap: 4px; margin-top: 2px"><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .6s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .72s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .84s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .96s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out 1.08s infinite"></span></span>
+</div>
+<div class="c-conn" aria-hidden="true" style="flex: 1 1 0; min-width: 32px; height: 12px; position: relative; overflow: hidden; background: linear-gradient(#2A352E, #2A352E) center / 100% 2px no-repeat"><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #C6F432; box-shadow: 0 0 10px #C6F432; animation: c-pkt 1.8s linear .45s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #C6F432; box-shadow: 0 0 10px #C6F432; animation: c-pkt 1.8s linear 1.05s infinite"></span><span style="position: absolute; top: 3px; left: -14%; width: 24px; height: 6px; border-radius: 3px; background: #C6F432; box-shadow: 0 0 10px #C6F432; animation: c-pkt 1.8s linear 1.65s infinite"></span></div>
+<div class="c-node" style="flex: 0 0 200px; box-sizing: border-box; padding: 16px; border: 1px solid #C6F432; border-radius: 12px; background: #121A0E; display: flex; flex-direction: column; gap: 6px; animation: c-glow 2.4s ease-in-out infinite">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #C6F432">04 · SERVE</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2">Self-service analytics</span>
+<span style="font-size: 13px; line-height: 1.4; color: #8FA096">ClickHouse + dbt platform</span>
+<span aria-hidden="true" style="display: flex; gap: 4px; margin-top: 2px"><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .8s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out .92s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out 1.04s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out 1.16s infinite"></span><span style="width: 18px; height: 4px; border-radius: 2px; background: #C6F432; animation: c-lit 1.6s ease-in-out 1.28s infinite"></span></span>
+</div>
+</div>
+<p style="margin: 22px 0 0; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; color: #8FA096">EVERY LAYER: data tests · freshness checks · alerting · role-based access</p>
+</div>
 </section>
 
-<section id="experience" class="sec" aria-labelledby="experience-h">
-  <div class="wrap sec-in">
-    <div class="head-row">
-      <div class="sec-title">
-        <p class="eyebrow">Experience</p>
-        <h2 class="h2" id="experience-h">What each role shipped</h2>
-      </div>
-    </div>
-    <div class="ex-grid">
-      <article class="card ex">
-        <div class="ex-head"><div><h3>Fore Coffee</h3><p class="ex-role">Lead Data Engineer · Jakarta</p></div><span class="pill pill-accent">Current</span></div>
-        <ul class="bullets">
-          <li>Cut BI reporting costs by more than 55% by finding slow, expensive BigQuery queries and rewriting the transformations behind them.</li>
-          <li>Designed the Bronze/Silver/Gold warehouse in dbt; built a ClickHouse self-service platform and a Cloud Run data observability service.</li>
-          <li>Moved ETL to Dagster; shipped an LLM sentiment pipeline. Leads one engineer and one intern.</li>
-        </ul>
-        <p class="ex-foot">Feb 2026 – now</p>
-      </article>
-      <article class="card ex">
-        <div class="ex-head"><div><h3>Freelance, via Upwork</h3><p class="ex-role">Data Engineering Consultant · Remote</p></div><span class="pill">Contract</span></div>
-        <ul class="bullets">
-          <li>Fixed a timezone-related reporting mismatch and ran a 12-month backfill.</li>
-          <li>Designed BigQuery layers for a US SaaS company.</li>
-          <li>Built a dbt, Kafka and Databricks medallion platform for a German trading firm; delivered Grafana dashboards.</li>
-        </ul>
-        <p class="ex-foot">Feb 2025 – Jun 2026</p>
-      </article>
-      <article class="card ex">
-        <div class="ex-head"><div><h3>Good Doctor Technology</h3><p class="ex-role">Lead Data Engineer · Jakarta</p></div></div>
-        <ul class="bullets">
-          <li>Built executive reporting models behind a Looker semantic layer used by about ten analysts.</li>
-          <li>Led the move to BigQuery with Terraform; enforced privacy and access controls.</li>
-          <li>Ran Cloud Composer pipelines; built a medical-chat summarisation agent.</li>
-        </ul>
-        <p class="ex-foot">Aug 2023 – Feb 2026</p>
-      </article>
-    </div>
+<div style="overflow: hidden; border-bottom: 1px solid #1E2621; padding: 26px 0">
+<div style="display: flex; align-items: center; width: max-content; animation: c-marquee 40s linear infinite">
+<ul aria-label="Tech stack" style="margin: 0; padding: 0 56px 0 0; list-style: none; display: flex; align-items: center; gap: 56px">
+<li><img loading="lazy" decoding="async" src="assets/logos/bigquery.png" alt="BigQuery" style="display: block; height: 56px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/clickhouse.png" alt="ClickHouse" style="display: block; height: 30px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/dbt.png" alt="dbt" style="display: block; height: 30px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/dagster.png" alt="Dagster" style="display: block; height: 54px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/kafka.svg" alt="Apache Kafka" style="display: block; height: 34px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/databricks.png" alt="Databricks" style="display: block; height: 50px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/terraform.png" alt="Terraform" style="display: block; height: 40px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/airflow.png" alt="Apache Airflow" style="display: block; height: 40px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/looker-studio.png" alt="Looker Studio" style="display: block; height: 26px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/metabase.png" alt="Metabase" style="display: block; height: 34px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/grafana.png" alt="Grafana" style="display: block; height: 54px; width: auto; opacity: 0.72"></li>
+</ul>
+<ul aria-hidden="true" style="margin: 0; padding: 0 56px 0 0; list-style: none; display: flex; align-items: center; gap: 56px">
+<li><img loading="lazy" decoding="async" src="assets/logos/bigquery.png" alt="" style="display: block; height: 56px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/clickhouse.png" alt="" style="display: block; height: 30px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/dbt.png" alt="" style="display: block; height: 30px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/dagster.png" alt="" style="display: block; height: 54px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/kafka.svg" alt="" style="display: block; height: 34px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/databricks.png" alt="" style="display: block; height: 50px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/terraform.png" alt="" style="display: block; height: 40px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/airflow.png" alt="" style="display: block; height: 40px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/looker-studio.png" alt="" style="display: block; height: 26px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/metabase.png" alt="" style="display: block; height: 34px; width: auto; opacity: 0.72"></li>
+<li><img loading="lazy" decoding="async" src="assets/logos/grafana.png" alt="" style="display: block; height: 54px; width: auto; opacity: 0.72"></li>
+</ul>
+</div>
+</div>
 
-    <div class="card earlier">
-      <table>
-        <caption class="label">Earlier roles</caption>
-        <thead><tr><th scope="col">Dates</th><th scope="col">Company · Role</th><th scope="col">What I did</th></tr></thead>
-        <tbody>
-          <tr><td class="when">Dec 2022 – Apr 2023</td><td class="who"><strong>AirAsia</strong><span>Data Software Engineer · Remote</span></td><td>Batch ETL on Databricks and Airflow handling about 2 TB a day, plus Dataflow streaming and Vertex AI ML pipelines.</td></tr>
-          <tr><td class="when">Aug 2021 – Dec 2022</td><td class="who"><strong>Youtap Indonesia</strong><span>Data Engineer · Jakarta</span></td><td>Set up the company data warehouse on Cloud Composer and built CI/CD for ELT.</td></tr>
-          <tr><td class="when">Jul 2020 – Jun 2021</td><td class="who"><strong>Huawei Technologies</strong><span>Senior Analytics Engineer · Remote</span></td><td>Built a client warehouse on self-hosted Airflow, with recurring reports.</td></tr>
-          <tr><td class="when">Apr 2019 – Jun 2020</td><td class="who"><strong>Pomona Technology</strong><span>Senior Data Scientist · Jakarta</span></td><td>Refined RNN models for OCR field extraction and managed junior data scientists.</td></tr>
-          <tr><td class="when">Apr 2018 – Apr 2019</td><td class="who"><strong>Bhinneka.Com</strong><span>Data Scientist · Jakarta</span></td><td>Developed fraud detection for e-commerce transactions.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
+<section id="numbers" aria-labelledby="c-num-h" style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; margin-bottom: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">02 / THE NUMBERS</span>
+<h2 id="c-num-h" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em">What the pipelines actually do</h2>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 15px; color: #8FA096">From production systems at Fore Coffee, AirAsia and Good Doctor, plus one personal build.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<article aria-label="BI reporting cost" style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: clamp(20px, 3vw, 32px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 24px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #8FA096">BI REPORTING COST · FORE COFFEE</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(96px, 9.6vw, 148px); line-height: 0.85; letter-spacing: -0.05em; color: #C6F432">−<span data-count="55">55</span>%</span>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px"><span style="flex: 0 0 60px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">BEFORE</span><span style="flex: 1 1 auto; height: 14px; border-radius: 7px; background: #1E2621; display: flex"><span style="width: 100%; border-radius: 7px; background: #4A5850"></span></span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="flex: 0 0 60px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">AFTER</span><span style="flex: 1 1 auto; height: 14px; border-radius: 7px; background: #1E2621; display: flex"><span style="width: 45%; border-radius: 7px; background: #C6F432; animation: c-shrink 2s cubic-bezier(.6,0,.2,1) .4s both"></span></span></div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #A9B8AE">Found the slowest, most expensive BigQuery queries, rewrote the transformations behind them, and weighed cost against performance across Looker Studio and Metabase.</p>
+</article>
+<div style="flex: 1 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(10px, 1.4vw, 16px)">
+<article style="box-sizing: border-box; padding: clamp(16px, 2vw, 24px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #8FA096">QUICKHOUSE THROUGHPUT</span>
+<span style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(38px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em"><span data-count="10">10</span>M</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #8FA096">rows/min</span></span>
+<span aria-hidden="true" style="height: 2px; background: #1E2621; display: flex"><span style="width: 100%; background: #4FE3C1; transform-origin: left; animation: c-line 1.6s cubic-bezier(.6,0,.2,1) .3s both"></span></span>
+<p style="margin: auto 0 0; font-size: 14px; color: #A9B8AE">GCP → AWS, in production at Fore Coffee</p>
+</article>
+<article style="box-sizing: border-box; padding: clamp(16px, 2vw, 24px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #8FA096">DAILY BATCH VOLUME</span>
+<span style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(38px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em"><span data-count="2" data-decimals="1">2</span> TB</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #8FA096">/day</span></span>
+<span aria-hidden="true" style="height: 2px; background: #1E2621; display: flex"><span style="width: 100%; background: #4FE3C1; transform-origin: left; animation: c-line 1.6s cubic-bezier(.6,0,.2,1) .45s both"></span></span>
+<p style="margin: auto 0 0; font-size: 14px; color: #A9B8AE">AirAsia, on Databricks and Airflow</p>
+</article>
+<article style="box-sizing: border-box; padding: clamp(16px, 2vw, 24px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #8FA096">ANALYSTS SELF-SERVING</span>
+<span style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(38px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em">~<span data-count="10">10</span></span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #8FA096">analysts</span></span>
+<span aria-hidden="true" style="height: 2px; background: #1E2621; display: flex"><span style="width: 100%; background: #4FE3C1; transform-origin: left; animation: c-line 1.6s cubic-bezier(.6,0,.2,1) .6s both"></span></span>
+<p style="margin: auto 0 0; font-size: 14px; color: #A9B8AE">On a Looker semantic layer at Good Doctor</p>
+</article>
+<article style="box-sizing: border-box; padding: clamp(16px, 2vw, 24px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.08em; color: #8FA096">STREAMING RUN COST</span>
+<span style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(38px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em">&lt;$<span data-count="15">15</span></span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #8FA096">/month</span></span>
+<span aria-hidden="true" style="height: 2px; background: #1E2621; display: flex"><span style="width: 100%; background: #4FE3C1; transform-origin: left; animation: c-line 1.6s cubic-bezier(.6,0,.2,1) .75s both"></span></span>
+<p style="margin: auto 0 0; font-size: 14px; color: #A9B8AE">WikiStream at ~30 events/s on GCP</p>
+</article>
+</div>
+</div>
 </section>
 
-<section id="work" class="sec" aria-labelledby="work-h">
-  <div class="wrap sec-in">
-    <div class="head-row">
-      <div class="sec-title">
-        <p class="eyebrow">Open source &amp; builds</p>
-        <h2 class="h2" id="work-h">Tools I maintain and platforms I built</h2>
-      </div>
-      <a class="arrow-link" href="https://github.com/mmirzafahmi">All repositories on GitHub
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-    </div>
-    <div class="proj-grid">
-      <article class="card proj">
-        <div class="row-between"><span class="repo">mmirzafahmi/quickhouse</span><span class="pill pill-accent">In production</span></div>
-        <h3>Quickhouse</h3>
-        <p class="proj-desc">Moves tables from PostgreSQL, MySQL, BigQuery or ClickHouse into ClickHouse, BigQuery or CSV.</p>
-        <p class="stat"><b>10M rows/min</b><span>GCP → AWS at Fore Coffee</span></p>
-        <ul class="tags" aria-label="Stack"><li>Rust</li><li>Python</li><li>Apache Arrow</li></ul>
-        <p class="links"><a href="https://github.com/mmirzafahmi/quickhouse">Source</a><a href="https://quickhouse.readthedocs.io">Docs</a><a href="https://pypi.org/project/quickhouse/">PyPI</a></p>
-      </article>
-      <article class="card proj">
-        <div class="row-between"><span class="repo">mmirzafahmi/graphmill</span><span class="pill">On PyPI</span></div>
-        <h3>graphmill</h3>
-        <p class="proj-desc">dbt-style modelling for property graphs: SQL, Cypher and export models in one project.</p>
-        <p class="stat"><b>3 model types</b><span>SQL · Cypher · export</span></p>
-        <ul class="tags" aria-label="Stack"><li>Python</li><li>Neo4j</li><li>ClickHouse</li></ul>
-        <p class="links"><a href="https://github.com/mmirzafahmi/graphmill">Source</a><a href="https://pypi.org/project/graphmill/">PyPI</a></p>
-      </article>
-      <article class="card proj">
-        <div class="row-between"><span class="repo">mmirzafahmi/wikistream-platform</span><span class="pill">Reference build</span></div>
-        <h3>WikiStream Platform</h3>
-        <p class="proj-desc">A streaming pipeline for Wikimedia events, from ingestion to Grafana, provisioned with Terraform.</p>
-        <p class="stat"><b>&lt;$15/month</b><span>at ~30 events a second</span></p>
-        <ul class="tags" aria-label="Stack"><li>Terraform</li><li>Python</li><li>dbt</li><li>BigQuery</li><li>Grafana</li></ul>
-        <p class="links"><a href="https://github.com/mmirzafahmi/wikistream-platform">Source</a></p>
-      </article>
-      <article class="card proj">
-        <div class="row-between"><span class="repo">mmirzafahmi/llm_agent_for_medical_chat</span><span class="pill">LLM system</span></div>
-        <h3>LLM agent for medical chat</h3>
-        <p class="proj-desc">An Indonesian-language consultation assistant with red-flag warnings and structured summaries.</p>
-        <p class="stat"><b>MedGemma 4B</b><span>on a GKE node with an NVIDIA L4</span></p>
-        <ul class="tags" aria-label="Stack"><li>Python</li><li>FastAPI</li><li>MedGemma</li><li>GKE</li></ul>
-        <p class="links"><a href="https://github.com/mmirzafahmi/llm_agent_for_medical_chat">Source</a></p>
-      </article>
-    </div>
-    <div class="card also">
-      <h3 class="label">Also on GitHub</h3>
-      <ul>
-        <li><a href="https://github.com/mmirzafahmi/marginalia"><b>Marginalia</b><span>PDF question-answering and annotation</span></a></li>
-        <li><a href="https://github.com/mmirzafahmi/us-elections-pipeline"><b>US elections pipeline</b><span>Campaign-finance data on ClickHouse and Dagster</span></a></li>
-        <li><a href="https://github.com/mmirzafahmi/llm-prompt-examiner-for-med-chat"><b>Prompt examiner</b><span>Test bench for medical-chat summary prompts, Gemini on Vertex AI</span></a></li>
-      </ul>
-    </div>
-  </div>
+<section id="experience" aria-labelledby="c-exp-h" style="border-top: 1px solid #1E2621">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; margin-bottom: 44px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">03 / RUN HISTORY</span>
+<h2 id="c-exp-h" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em">Eight years in production</h2>
+</div>
+<p style="margin: 0; max-width: 400px; font-size: 15px; color: #8FA096">From fraud models in 2018 to warehouses and LLM pipelines today, across retail, e-commerce, travel, healthcare and payments.</p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none">
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.05s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; border-radius: 50%; background: #C6F432; animation: c-pulse 2s ease-out infinite"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">FEB 2026 — NOW <span style="color: #C6F432">● RUNNING</span></span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Fore Coffee</h3>
+<span style="font-size: 15px; color: #A9B8AE">Lead Data Engineer · Jakarta</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Cut BI reporting costs by more than 55% by finding slow, expensive BigQuery queries and rewriting the transformations behind them.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Designed the Bronze/Silver/Gold warehouse in dbt; built a ClickHouse self-service platform and a Cloud Run data observability service.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Moved ETL to Dagster and shipped an LLM sentiment pipeline. Leads one engineer and one intern.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.11s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px dashed #4FE3C1"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">FEB 2025 — JUN 2026 <span style="color: #4FE3C1">CONTRACT</span></span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Freelance, via Upwork</h3>
+<span style="font-size: 15px; color: #A9B8AE">Data Engineering Consultant · Remote</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Fixed a timezone-related reporting mismatch and ran a 12-month backfill.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Designed BigQuery layers for a US SaaS company; built a dbt, Kafka and Databricks medallion platform for a German trading firm.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Delivered Grafana dashboards.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.17s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">AUG 2023 — FEB 2026</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Good Doctor Technology</h3>
+<span style="font-size: 15px; color: #A9B8AE">Lead Data Engineer · Jakarta</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Built executive reporting models behind a Looker semantic layer used by about ten analysts.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Led the move to BigQuery with Terraform and enforced privacy and access controls.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Ran Cloud Composer pipelines; built a medical-chat summarisation agent.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.23s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">DEC 2022 — APR 2023</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">AirAsia</h3>
+<span style="font-size: 15px; color: #A9B8AE">Data Software Engineer · Remote</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Batch ETL on Databricks and Airflow handling about 2 TB a day, plus Dataflow streaming and Vertex AI ML pipelines.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.29s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">AUG 2021 — DEC 2022</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Youtap Indonesia</h3>
+<span style="font-size: 15px; color: #A9B8AE">Data Engineer · Jakarta</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Set up the company data warehouse on Cloud Composer and built CI/CD for ELT.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.35s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">JUL 2020 — JUN 2021</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Huawei Technologies</h3>
+<span style="font-size: 15px; color: #A9B8AE">Senior Analytics Engineer · Remote</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Built a client warehouse on self-hosted Airflow, with recurring reports.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.41s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; bottom: 0; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">APR 2019 — JUN 2020</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Pomona Technology</h3>
+<span style="font-size: 15px; color: #A9B8AE">Senior Data Scientist · Jakarta</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Refined RNN models for OCR field extraction and managed junior data scientists.</span></li>
+</ul>
+</div>
+</li>
+<li style="display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 20px; animation: c-rise .7s ease-out 0.47s both">
+<span aria-hidden="true" style="position: relative; display: flex; justify-content: center"><span style="position: absolute; top: 0; height: 20px; width: 2px; background: #1E2621"></span><span style="position: relative; margin-top: 4px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: #0B0E0C; border: 2px solid #4A5850"></span></span>
+<div style="padding-bottom: 0; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; color: #8FA096">APR 2018 — APR 2019</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em">Bhinneka.Com</h3>
+<span style="font-size: 15px; color: #A9B8AE">Data Scientist · Jakarta</span>
+</div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9D4CC">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; color: #4FE3C1">›</span><span>Developed fraud detection for e-commerce transactions.</span></li>
+</ul>
+</div>
+</li>
+</ol>
+</div>
 </section>
 
-<section id="skills" class="sec" aria-labelledby="skills-h">
-  <div class="wrap sec-in">
-    <div class="split">
-      <div class="split-side">
-        <p class="eyebrow">Skills</p>
-        <h2 class="h2" id="skills-h">Stack</h2>
-        <p class="split-desc">Grouped by the job each tool does in a warehouse.</p>
-      </div>
-      <div class="split-main card skills">
-        <div class="skill-row"><h3>Warehousing &amp; modelling</h3><ul class="chips"><li>BigQuery</li><li>ClickHouse</li><li>dbt</li><li>Kimball modelling</li><li>Medallion</li><li>Data marts</li><li>Metric definitions</li><li>Semantic layers</li></ul></div>
-        <div class="skill-row"><h3>Pipelines</h3><ul class="chips"><li>SQL</li><li>Python</li><li>Dagster</li><li>Airflow / Cloud Composer</li><li>Databricks</li><li>Kafka</li><li>Dataflow</li><li>Pub/Sub</li><li>DB and API ingestion</li></ul></div>
-        <div class="skill-row"><h3>Reliability &amp; governance</h3><ul class="chips"><li>Data quality tests</li><li>Freshness monitoring</li><li>Alerting</li><li>Cross-source reconciliation</li><li>Query tuning</li><li>Privacy and RBAC</li></ul></div>
-        <div class="skill-row"><h3>Infrastructure</h3><ul class="chips"><li>GCP</li><li>AWS</li><li>Terraform</li><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li></ul></div>
-        <div class="skill-row"><h3>BI</h3><ul class="chips"><li>Looker</li><li>Looker Studio</li><li>Metabase</li><li>Grafana</li></ul></div>
-        <div class="skill-row"><h3>AI</h3><ul class="chips"><li>LLM and agentic pipelines</li><li>LangChain</li><li>ChromaDB</li><li>Gemini</li><li>MedGemma</li><li>Claude Code</li></ul></div>
-      </div>
-    </div>
-
-    <div class="split edu" id="education">
-      <div class="split-side">
-        <p class="eyebrow">Education</p>
-        <h2 class="h2">Physics, then computation</h2>
-      </div>
-      <div class="split-main edu-grid">
-        <div class="card edu-card"><span class="edu-y">2017</span><b>M.Eng. Informatics Engineering</b><span class="edu-where">Universitat de Lleida</span></div>
-        <div class="card edu-card"><span class="edu-y">2017</span><b>M.Sc. Computational Science</b><span class="edu-where">Institut Teknologi Bandung</span></div>
-        <div class="card edu-card"><span class="edu-y">2013</span><b>B.Sc. Physics</b><span class="edu-where">Universitas Gadjah Mada</span></div>
-      </div>
-    </div>
-  </div>
+<section id="work" aria-labelledby="c-work-h" style="border-top: 1px solid #1E2621">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; margin-bottom: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">04 / SHIPPED</span>
+<h2 id="c-work-h" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em">Open source and reference builds</h2>
+</div>
+<a href="https://github.com/mmirzafahmi" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #8FA096">github.com/mmirzafahmi
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 16px">
+<article class="c-lift" style="box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">mmirzafahmi/quickhouse</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 999px; background: #C6F432; color: #0B0E0C">IN PRODUCTION</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -0.02em">Quickhouse</h3>
+<p style="margin: 0; color: #A9B8AE">Moves tables from PostgreSQL, MySQL, BigQuery or ClickHouse into ClickHouse, BigQuery or CSV.</p>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C6F432">10M rows/min · GCP → AWS at Fore Coffee<span aria-hidden="true" style="width: 8px; height: 15px; background: #C6F432; animation: c-blink 1s steps(1) infinite"></span></span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #A9B8AE"><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Rust</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Python</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Apache Arrow</span></div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px"><a href="https://github.com/mmirzafahmi/quickhouse" style="display: inline-flex; align-items: center; min-height: 44px">Source ↗</a><a href="https://quickhouse.readthedocs.io" style="display: inline-flex; align-items: center; min-height: 44px">Docs ↗</a><a href="https://pypi.org/project/quickhouse/" style="display: inline-flex; align-items: center; min-height: 44px">PyPI ↗</a></div>
+</article>
+<article class="c-lift" style="box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">mmirzafahmi/graphmill</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em; padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E; color: #A9B8AE">ON PYPI</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -0.02em">graphmill</h3>
+<p style="margin: 0; color: #A9B8AE">dbt-style modelling for property graphs: SQL, Cypher and export models in one project.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #A9B8AE"><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Python</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Neo4j</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">ClickHouse</span></div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px"><a href="https://github.com/mmirzafahmi/graphmill" style="display: inline-flex; align-items: center; min-height: 44px">Source ↗</a><a href="https://pypi.org/project/graphmill/" style="display: inline-flex; align-items: center; min-height: 44px">PyPI ↗</a></div>
+</article>
+<article class="c-lift" style="box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">mmirzafahmi/wikistream-platform</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em; padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E; color: #A9B8AE">&lt;$15 / MONTH</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -0.02em">WikiStream Platform</h3>
+<p style="margin: 0; color: #A9B8AE">Wikimedia events at about 30 a second, from ingestion to Grafana, provisioned with Terraform.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #A9B8AE"><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Terraform</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Python</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">dbt</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">BigQuery</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Grafana</span></div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px"><a href="https://github.com/mmirzafahmi/wikistream-platform" style="display: inline-flex; align-items: center; min-height: 44px">Source ↗</a></div>
+</article>
+<article class="c-lift" style="box-sizing: border-box; padding: clamp(20px, 2.4vw, 28px); border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px"><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096">mmirzafahmi/llm_agent_for_medical_chat</span><span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; letter-spacing: 0.06em; padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E; color: #A9B8AE">MEDGEMMA 4B · L4</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 32px; letter-spacing: -0.02em">LLM agent for medical chat</h3>
+<p style="margin: 0; color: #A9B8AE">An Indonesian-language consultation assistant with red-flag warnings and structured summaries, served from GKE.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #A9B8AE"><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">Python</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">FastAPI</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">MedGemma</span><span style="padding: 3px 9px; border-radius: 999px; border: 1px solid #2A352E">GKE</span></div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px"><a href="https://github.com/mmirzafahmi/llm_agent_for_medical_chat" style="display: inline-flex; align-items: center; min-height: 44px">Source ↗</a></div>
+</article>
+</div>
+</div>
 </section>
 
-<section id="contact" class="contact" aria-labelledby="contact-h">
-  <div class="contact-card">
-    <div class="contact-copy">
-      <p class="eyebrow">Contact</p>
-      <h2 id="contact-h">Email is the fastest way to reach me.</h2>
-      <p>Open to work and willing to relocate. Based in Jakarta (UTC+7), and I have worked asynchronously with teams in Europe and the US.</p>
-    </div>
-    <div class="contact-actions">
-      <a class="email" href="mailto:mmirzafahmi@live.com">mmirzafahmi@live.com</a>
-      <div class="socials">
-        <a href="https://www.linkedin.com/in/mmirzafahmi">LinkedIn</a>
-        <a href="https://github.com/mmirzafahmi">GitHub</a>
-        <a href="https://gitlab.com/mmirzafahmi">GitLab</a>
-      </div>
-    </div>
-  </div>
+<section id="skills" aria-labelledby="c-sk-h" style="border-top: 1px solid #1E2621">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px; margin-bottom: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">05 / STACK</span>
+<h2 id="c-sk-h" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em">Tools and practices</h2>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 15px; color: #8FA096">Grouped by the job each one does in a pipeline.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 16px">
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">01</span>Warehousing &amp; modelling</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">BigQuery</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">ClickHouse</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">dbt</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Kimball modelling</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Medallion</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Data marts</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Metric definitions</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Semantic layers</li></ul>
+</div>
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">02</span>Pipelines</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">SQL</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Python</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Dagster</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Airflow / Cloud Composer</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Databricks</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Kafka</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Dataflow</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Pub/Sub</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">DB and API ingestion</li></ul>
+</div>
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">03</span>Reliability &amp; governance</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Data quality tests</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Freshness monitoring</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Alerting</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Cross-source reconciliation</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Query tuning</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Privacy and RBAC</li></ul>
+</div>
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">04</span>Infrastructure</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">GCP</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">AWS</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Terraform</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Docker</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">GitHub Actions</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">CI/CD</li></ul>
+</div>
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">05</span>BI</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Looker</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Looker Studio</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Metabase</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Grafana</li></ul>
+</div>
+<div style="box-sizing: border-box; padding: 24px; border-radius: 16px; border: 1px solid #2A352E; background: #0F1411; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; display: flex; gap: 10px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #E9F0EA"><span style="color: #4FE3C1">06</span>AI</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; color: #C9D4CC"><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">LLM and agentic pipelines</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">LangChain</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">ChromaDB</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Gemini</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">MedGemma</li><li style="padding: 4px 10px; border-radius: 999px; border: 1px solid #2A352E">Claude Code</li></ul>
+</div>
+</div>
+
+<div id="education" style="margin-top: clamp(56px, 7vw, 80px); display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">06 / EDUCATION</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(30px, 3vw, 40px); line-height: 1.05; letter-spacing: -0.03em">Physics, then computation</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
+<div style="box-sizing: border-box; padding: 22px 24px; border-radius: 16px; border: 1px solid #2A352E; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #4FE3C1">2017</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">M.Eng. Informatics Engineering</span>
+<span style="font-size: 15px; color: #A9B8AE">Universitat de Lleida</span>
+</div>
+<div style="box-sizing: border-box; padding: 22px 24px; border-radius: 16px; border: 1px solid #2A352E; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #4FE3C1">2017</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">M.Sc. Computational Science</span>
+<span style="font-size: 15px; color: #A9B8AE">Institut Teknologi Bandung</span>
+</div>
+<div style="box-sizing: border-box; padding: 22px 24px; border-radius: 16px; border: 1px solid #2A352E; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #4FE3C1">2013</span>
+<span style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">B.Sc. Physics</span>
+<span style="font-size: 15px; color: #A9B8AE">Universitas Gadjah Mada</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" aria-labelledby="c-ct-h" style="border-top: 1px solid #1E2621; background-color: #0D110E; background-image: linear-gradient(#141A16 1px, transparent 1px), linear-gradient(90deg, #141A16 1px, transparent 1px); background-size: 40px 40px">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(64px, 9vw, 112px) clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 28px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #C6F432">07 / CONTACT</span>
+<h2 id="c-ct-h" style="margin: 0; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: clamp(44px, 6.4vw, 100px); line-height: 0.95; letter-spacing: -0.045em">Let's talk about<br>your data.</h2>
+<a href="mailto:mmirzafahmi@live.com" style="position: relative; align-self: flex-start; padding-bottom: 8px; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(28px, 3.4vw, 48px); color: #C6F432">mmirzafahmi@live.com<span aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #C6F432; transform-origin: left; animation: c-line 1.2s cubic-bezier(.6,0,.2,1) .6s both"></span></a>
+<p style="margin: 0; font-size: 17px; color: #A9B8AE">Open to work and willing to relocate. Based in Jakarta (UTC+7), and I have worked asynchronously with teams in Europe and the US.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 14px">
+<a href="https://www.linkedin.com/in/mmirzafahmi" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 999px; border: 1px solid #2A352E">LinkedIn ↗</a>
+<a href="https://github.com/mmirzafahmi" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 999px; border: 1px solid #2A352E">GitHub ↗</a>
+<a href="https://gitlab.com/mmirzafahmi" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 999px; border: 1px solid #2A352E">GitLab ↗</a>
+</div>
+</div>
 </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-in"><span>© 2026 M Mirza Fahmi</span><span>Lead Data Engineer · Jakarta</span></div>
+<footer style="border-top: 1px solid #1E2621">
+<div style="max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 3vw, 40px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; color: #8FA096"><span>© 2026 M Mirza Fahmi</span><span>Lead Data Engineer · Jakarta</span></div>
 </footer>
+
+</div>
 
 <script>
 (function () {
-  var root = document.documentElement;
-  var themeBtn = document.getElementById('theme-toggle');
-  var metas = document.querySelectorAll('meta[name="theme-color"]');
-  var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
-
-  function stored() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
-  function apply(t) {
-    root.setAttribute('data-theme', t);
-    var label = t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-    themeBtn.setAttribute('aria-label', label);
-    themeBtn.setAttribute('title', label);
-    for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', t === 'dark' ? '#181C19' : '#FFFFFF');
+  var els = document.querySelectorAll('[data-count]');
+  if (!els.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  function run(el) {
+    var end = parseFloat(el.getAttribute('data-count'));
+    var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    var start = performance.now(), dur = 1800;
+    function tick(now) {
+      var p = Math.min(1, (now - start) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = p < 1 ? (end * e).toFixed(dec) : String(end);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
   }
-  apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-  themeBtn.addEventListener('click', function () {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    apply(next);
-    try { localStorage.setItem('theme', next); } catch (e) {}
-  });
-  if (mq) {
-    var follow = function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); };
-    if (mq.addEventListener) mq.addEventListener('change', follow); else if (mq.addListener) mq.addListener(follow);
-  }
-
-  var menuBtn = document.getElementById('menu-toggle');
-  var nav = document.getElementById('site-nav');
-  function setMenu(open) {
-    nav.classList.toggle('is-open', open);
-    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('is-open')); });
-  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); menuBtn.focus(); }
-  });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { io.unobserve(en.target); run(en.target); }
+    });
+  }, { threshold: 0.4 });
+  els.forEach(function (el) { el.textContent = (0).toFixed(parseInt(el.getAttribute('data-decimals') || '0', 10)); io.observe(el); });
 })();
 </script>
 </body>

@@ -2,10 +2,11 @@
 
 Source for my personal site at <https://mmirzafahmi.github.io/>.
 
-Plain HTML and CSS with no build step. A small inline script handles the
-light/dark toggle (it follows the system setting until a visitor picks one) and
-the mobile menu; the page still reads fine without JavaScript. GitHub Pages
-serves the `main` branch as is (`.nojekyll` turns off Jekyll processing).
+Plain HTML and CSS with no build step. A small inline script counts the
+headline numbers up when they scroll into view; the page reads fine without
+JavaScript, and all motion stops for visitors who prefer reduced motion.
+GitHub Pages serves the `main` branch as is (`.nojekyll` turns off Jekyll
+processing).
 
 ## Local preview
 
@@ -17,6 +18,8 @@ Then open <http://localhost:8000>.
 
 ## Files
 
-- `index.html`: all content, plus the theme and menu script
-- `style.css`: layout, light and dark themes, print styles
+- `index.html`: all content and layout, plus the count-up script
+- `style.css`: animations, hover and focus states, and the phone layout
+- `assets/mirza.jpg`: portrait
+- `assets/logos/`: one-colour tool logos for the stack strip
 - `favicon.svg`: site icon
